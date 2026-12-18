@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CIVIQ – Community Readiness & Intervention Recommendation System
 
-## Getting Started
+**An AI-assisted decision-support platform for identifying community needs and recommending suitable social interventions.**
 
-First, run the development server:
+## 🌱 About the Project
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+CIVIQ is designed to help NGOs, educational institutions, CSR teams, and volunteer organizations identify community requirements and choose interventions that can create meaningful impact.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Instead of conducting activities without understanding the actual needs of a community, CIVIQ uses structured community audits and multi-criteria evaluation to recommend suitable interventions based on local conditions.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🎯 Key Objectives
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Identify community needs through structured digital audits.
+- Evaluate the readiness and suitability of locations for social interventions.
+- Recommend activities based on community requirements.
+- Support better allocation of volunteers, resources, and budgets.
+- Provide transparent reasoning behind recommendations.
 
-## Learn More
+## ⚙️ How CIVIQ Works
 
-To learn more about Next.js, take a look at the following resources:
+1. **Select Location:** Choose the type of location to be assessed.
+2. **Conduct Community Audit:** Enter location details, observations, infrastructure conditions, and resource requirements.
+3. **Review Assessment:** Review the collected audit information.
+4. **Generate Recommendation:** Evaluate possible interventions using multiple criteria.
+5. **View Results:** Receive recommendations with impact scores, supporting rationale, resource requirements, and implementation guidance.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🤖 Recommendation Engine
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+CIVIQ follows an AI-assisted, Multi-Criteria Decision Analysis (MCDA) approach.
 
-## Deploy on Vercel
+Potential interventions are evaluated using criteria such as:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Community Need
+- Expected Impact
+- Feasibility
+- Resource Availability
+- Cost and Budget
+- Location Suitability
+- Sustainability
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The evaluation helps identify interventions that best match the needs and conditions of the assessed community.
+
+## 🛠️ Technology Stack
+
+- **Frontend:** Next.js, React, TypeScript
+- **Styling:** Tailwind CSS / CSS
+- **Development:** Visual Studio Code, Git, GitHub
+- **Deployment:** Vercel
+
+*The recommendation engine and its underlying evaluation logic are part of the CIVIQ application.*
+
+## © Copyright & Usage Notice
+
+**Copyright © 2026 Chinmayee Sankaran. All rights reserved.**
+
+CIVIQ is an independently developed academic and portfolio project.
+
+The source code, original design, project documentation, and original content are protected by copyright.
+
+No permission is granted to copy, reproduce, redistribute, modify, publish, or commercially use this project or substantial portions of its original work without prior written permission from the copyright holder.
+
+Third-party libraries, frameworks, and assets remain the property of their respective owners and are subject to their own licenses.
+
+Viewing this repository does not grant permission to reuse or claim ownership of the original work.
