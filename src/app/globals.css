@@ -1,26 +1,73 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@variant dark (&:where(.dark, .dark *));
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --bg-page: #F6F2E8;
+    --bg-card: #FAF6EC;
+    --bg-subtle: #F2ECDC;
+    --bg-muted: #E8EEDC;
+    --bg-sidebar: #3E5B47;
+    --border: #E5DCB8;
+    --border-strong: #D6C99E;
+    --text-primary: #2C241B;
+    --text-secondary: #6B5E4F;
+    --text-muted: #8E8170;
+    --sage: #3E5B47;
+    --sage-hover: #2F4737;
+    --sage-light: #E4EBD8;
+    --mustard: #DFA84B;
+    --mustard-hover: #C59035;
+    --mustard-light: #F5EED8;
+    --earth: #7D5335;
+    --warning: #D76B4D;
+  }
+
+  .dark {
+    --bg-page: #17231A;
+    --bg-card: #233428;
+    --bg-subtle: #2C3F31;
+    --bg-muted: #344B3B;
+    --bg-sidebar: #203125;
+    --border: #324838;
+    --border-strong: #415B49;
+    --text-primary: #EFEADB;
+    --text-secondary: #B2C4B5;
+    --text-muted: #849B87;
+    --sage: #557D5F;
+    --sage-hover: #45684E;
+    --sage-light: #2C3F31;
+    --mustard: #E8B65A;
+    --mustard-hover: #D5A041;
+    --mustard-light: #364A3B;
+    --earth: #C49067;
+    --warning: #E07B61;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    font-family: var(--font-inter), system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-poppins), system-ui, sans-serif;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Warm illustrated card shadow */
+.shadow-warm {
+  box-shadow: 0 4px 18px -2px rgba(95, 70, 40, 0.06), 0 2px 6px -1px rgba(62, 91, 71, 0.04);
+}
+.dark .shadow-warm {
+  box-shadow: 0 4px 18px -2px rgba(0, 0, 0, 0.3), 0 2px 6px -1px rgba(0, 0, 0, 0.2);
+}
+.shadow-warm-hover:hover {
+  box-shadow: 0 10px 28px -4px rgba(95, 70, 40, 0.1), 0 4px 12px -2px rgba(62, 91, 71, 0.06);
+}
+
+.theme-transition {
+  transition: background-color 200ms ease, border-color 200ms ease, color 200ms ease;
 }
